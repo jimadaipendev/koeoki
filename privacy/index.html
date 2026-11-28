@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>声おき プライバシーポリシー</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE 正式な規約文書。白地に墨色、アプリのオレンジは見出しの印だけ
+   IDEA 1枚の規約書。最初に「何も集めない」という結論
+   PICTURE データの流れを示す小さな図（端末の中で完結し、外へ出ない）
+   COLOUR 白・墨・オレンジ #FF7A45。夜は録音カードと同じ #14161A
+   TYPE Noto Sans JP
+   LAYOUT 1段組み、最大 720px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14161a);--ink:light-dark(#16181c,#f4f2ee);--sub:light-dark(#5b6068,#a9adb5);--line:light-dark(#dfe2e6,#3a3e46);--card:light-dark(#f6f7f9,#1e2127);--acc:#ff7a45;--acc-ink:light-dark(#c2410c,#ff9466)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans JP","Hiragino Sans",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:40px max(5vw,16px) 64px}
+.app{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--acc-ink);margin-bottom:12px}
+.dot{width:12px;height:12px;border-radius:4px;background:var(--acc)}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.2;margin:0 0 10px}
+h2{font-size:20px;line-height:1.4;margin:36px 0 10px;padding-top:20px;border-top:1px solid var(--line)}
+p,li{max-width:40em}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:1.3em}
+li{margin:4px 0}
+.meta{color:var(--sub);font-size:14px}
+.summary{background:var(--card);border-radius:14px;padding:18px 20px;margin:24px 0 8px}
+.summary p:last-child{margin:0}
+figure{margin:20px 0 0}
+svg{display:block;width:100%;height:auto;color:var(--ink)}
+svg text{fill:currentColor;font:13px "Noto Sans JP",sans-serif}
+svg .b{font-weight:700}
+svg .s{fill:var(--sub);font-size:12px}
+.box{fill:var(--bg);stroke:var(--line);stroke-width:1.4}
+.phone{fill:none;stroke:var(--acc);stroke-width:2}
+.ln{stroke:currentColor;stroke-width:1.4;fill:none}
+.x{stroke:#d33;stroke-width:2.4}
+figcaption{font-size:14px;color:var(--sub);margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0 12px}
+th,td{text-align:left;vertical-align:top;padding:9px 8px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--sub);white-space:nowrap}
+a{color:var(--acc-ink)}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.en{margin-top:40px;padding-top:20px;border-top:2px solid var(--ink)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td:first-child{font-weight:700}}
+</style>
+</head>
+<body>
+<main>
+<div class="app"><span class="dot" aria-hidden="true"></span>声おき</div>
+<h1>プライバシーポリシー</h1>
+<p class="meta">制定日：2026年11月28日</p>
+
+<div class="summary">
+<p><strong>声おきは、あなたの情報を開発者や第三者に送信しません。</strong>録音した声の文字起こしも、AI によるタイトル作成も、すべてお使いの iPhone の中で行います。録音した音声は保存しません。アカウント登録、広告、トラッキングもありません。</p>
+<figure>
+<svg viewBox="0 0 640 170" role="img" aria-label="声とメモは iPhone の中で処理され、外部のサーバーへは送られないことを示す図">
+<rect class="phone" x="10" y="10" width="440" height="150" rx="22"/>
+<text class="b" x="30" y="38">お使いの iPhone の中</text>
+<rect class="box" x="30" y="58" width="120" height="70" rx="10"/><text class="b" x="90" y="90" text-anchor="middle">声</text><text class="s" x="90" y="110" text-anchor="middle">保存しない</text>
+<rect class="box" x="175" y="58" width="120" height="70" rx="10"/><text class="b" x="235" y="90" text-anchor="middle">文字起こし</text><text class="s" x="235" y="110" text-anchor="middle">端末内で処理</text>
+<rect class="box" x="320" y="58" width="110" height="70" rx="10"/><text class="b" x="375" y="90" text-anchor="middle">メモ1件</text><text class="s" x="375" y="110" text-anchor="middle">端末内に保存</text>
+<line class="ln" x1="150" y1="93" x2="171" y2="93"/><line class="ln" x1="295" y1="93" x2="316" y2="93"/>
+<rect class="box" x="510" y="58" width="120" height="70" rx="10"/><text class="b" x="570" y="90" text-anchor="middle">外部サーバー</text><text class="s" x="570" y="110" text-anchor="middle">送信なし</text>
+<line class="ln" x1="450" y1="93" x2="506" y2="93" stroke-dasharray="5 4"/>
+<line class="x" x1="468" y1="81" x2="488" y2="105"/><line class="x" x1="488" y1="81" x2="468" y2="105"/>
+</svg>
+</figure>
+</div>
+
+<h2>1. 取り扱う情報</h2>
+<p>本アプリは、次の情報を iPhone の中だけで扱います。開発者がこれらを受け取ることはありません。</p>
+<table class="stack">
+<thead><tr><th>情報</th><th>使い方</th><th>保存</th></tr></thead>
+<tbody>
+<tr><td>マイクの音声</td><td>録音中だけ取得し、その場で文字に変換します。</td><td>保存しません</td></tr>
+<tr><td>メモの内容</td><td>文字起こしの結果と、ロック画面に表示する文章です。</td><td>端末内に1件だけ</td></tr>
+<tr><td>アプリの設定</td><td>初回案内の完了状況、AI による整形のオン・オフです。</td><td>端末内</td></tr>
+<tr><td>直近のエラー</td><td>メモを登録できなかった理由を、アプリの画面で表示するために使います。</td><td>端末内</td></tr>
+</tbody></table>
+
+<h2>2. 利用する iPhone の機能</h2>
+<ul>
+<li><strong>マイク：</strong>ロック画面のウィジェットのマイクボタンを押したときだけ録音します。録音中はロック画面とダイナミックアイランドに表示されます。</li>
+<li><strong>音声認識：</strong>Apple の音声認識を、端末内で処理する設定で使います。サーバーへ送る方式には切り替えません。</li>
+<li><strong>Apple Intelligence：</strong>対応する iPhone で有効な場合に、端末内の言語モデルでメモの短いタイトルを作ります。</li>
+</ul>
+<p>これらの機能の扱いには、Apple のプライバシーポリシーも適用されます。</p>
+
+<h2>3. 第三者への提供・外部送信</h2>
+<p>本アプリは、取り扱う情報を第三者に提供せず、外部のサーバーへ送信しません。利用状況の分析ツール、広告、トラッキングの仕組みは組み込んでいません。</p>
+
+<h2>4. 保存期間と削除</h2>
+<ul>
+<li>メモは、チェックボタンで削除するか、新しいメモで置き換えるまで端末に残ります。</li>
+<li>アプリを削除すると、メモと設定もすべて削除されます。</li>
+<li>iCloud などへのバックアップや同期は行いません（iPhone 本体のバックアップに含まれる場合があります）。</li>
+</ul>
+
+<h2>5. ロック画面への表示について</h2>
+<p>メモはロック画面に表示されるため、iPhone を見た人に読まれる可能性があります。人に見られたくない内容は登録しないでください。</p>
+
+<h2>6. お子さまの利用</h2>
+<p>本アプリは年齢を問わず利用でき、お子さまの情報を収集することもありません。</p>
+
+<h2>7. 改定</h2>
+<p>本ポリシーを改定する場合は、このページで改定日とともにお知らせします。</p>
+
+<h2>8. お問い合わせ</h2>
+<p>メール：<a href="mailto:jimadaipen.dev@gmail.com">jimadaipen.dev@gmail.com</a></p>
+
+<section class="en" lang="en">
+<h2 style="border:0;margin-top:0;padding-top:0">Privacy Policy (English summary)</h2>
+<p>Koe Oki (声おき) does not collect, transmit or share any personal data. Audio is processed only while recording and is never saved. Speech recognition and title generation (Apple Intelligence) run entirely on the device. The single note and the app settings are stored only on the device and are deleted when the app is removed. The app contains no analytics, advertising or tracking.</p>
+<p>Contact: jimadaipen.dev@gmail.com</p>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>声おき サポート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE 落ち着いたサポートページ。困ったときにすぐ答えが見つかる
+   IDEA 実際のロック画面のスクリーンショットを、使い方の図にする
+   PICTURE 録音中のカードとウィジェットが出ている実際のロック画面
+   COLOUR 白・墨・アプリのオレンジ #FF7A45
+   TYPE Noto Sans JP
+   LAYOUT 冒頭に図と3つの手順、下によくある質問と問い合わせ。最大 900px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14161a);--ink:light-dark(#16181c,#f4f2ee);--sub:light-dark(#5b6068,#a9adb5);--line:light-dark(#dfe2e6,#3a3e46);--card:light-dark(#f6f7f9,#1e2127);--acc:#ff7a45;--acc-ink:light-dark(#c2410c,#ff9466)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans JP","Hiragino Sans",system-ui,sans-serif;overflow-x:clip}
+main{max-width:920px;margin:0 auto;padding:40px max(5vw,16px) 64px}
+.app{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--acc-ink);margin-bottom:10px}
+.dot{width:12px;height:12px;border-radius:4px;background:var(--acc)}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:0 0 10px}
+h2{font-size:22px;line-height:1.4;margin:44px 0 12px}
+p{margin:0 0 12px;max-width:42em}
+.lead{font-size:17px}
+.first{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:36px;align-items:center;margin-top:24px}
+.shot{margin:0}
+.shot img{display:block;width:100%;height:auto;border-radius:36px;box-shadow:0 0 0 8px light-dark(#e9ebef,#262a31)}
+.shot figcaption{font-size:13px;color:var(--sub);margin-top:14px;text-align:center}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px}
+.n{width:40px;height:40px;border-radius:50%;background:var(--acc);color:#1a0f0a;font-weight:700;display:grid;place-items:center}
+.steps b{display:block}
+.note{font-size:14px;color:var(--sub)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px;list-style-position:outside}
+summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+details p{color:var(--ink)}
+.contact{background:var(--card);border-radius:14px;padding:20px 22px}
+a{color:var(--acc-ink)}
+table{border-collapse:collapse;font-size:15px}
+td{padding:6px 16px 6px 0;vertical-align:top}
+td:first-child{color:var(--sub);white-space:nowrap}
+@media(max-width:700px){.first{grid-template-columns:minmax(0,1fr)}.shot{max-width:300px;margin:0 auto;width:100%}}
+</style>
+</head>
+<body>
+<main>
+<div class="app"><span class="dot" aria-hidden="true"></span>声おき</div>
+<h1>サポート</h1>
+<p class="lead">声おきは、ロック画面のウィジェットを押して話すだけで、覚えておきたいことをメモにしておけるアプリです。</p>
+
+<div class="first">
+<figure class="shot"><img src="lock-recording.jpg" width="598" height="1300" alt="ロック画面に、声おきの録音中のカード（経過時間、波形、話した言葉、停止して保存ボタン）とウィジェットが表示されている"><figcaption>録音中のロック画面（iPhone の実際の画面）</figcaption></figure>
+<ol class="steps">
+<li><span class="n">1</span><div><b>ウィジェットを置く</b>ロック画面を長押しして「カスタマイズ」を選び、「ウィジェットを追加」から「声おき」を追加します。</div></li>
+<li><span class="n">2</span><div><b>マイクボタンを押して話す</b>ロック画面のまま録音が始まり、話した言葉がその場で文字になります。黙ると自動で止まります。</div></li>
+<li><span class="n">3</span><div><b>済んだらチェック</b>表示されたメモは、チェックボタンで消せます。新しく話すと前のメモと置き換わります。</div></li>
+<li><span class="n">AI</span><div><b>AI が短いタイトルにまとめる</b>話した内容を、ロック画面で一目で分かる一言にまとめます。<span class="note">Apple Intelligence に対応した iPhone・iOS で、Apple Intelligence がオンのときに使えます。使えない場合は、文字起こしの結果をそのまま表示します。</span></div></li>
+</ol>
+</div>
+
+<h2>よくある質問</h2>
+<details><summary>ボタンを押すと Face ID を求められます</summary><p>iPhone がロックされているとき、ウィジェットのボタンを使うには iOS が認証を求めます。iOS の仕組みによるもので、アプリ側では変えられません。認証が済むと、ロック画面のまま録音が始まります。</p></details>
+<details><summary>押しても録音が始まりません</summary><p>アプリを開き、設定画面でマイク、音声認識、ライブアクティビティが許可されているか確認してください。ロック画面からは許可の確認画面を出せないため、最初にアプリで許可しておく必要があります。iPhone の再起動直後は、一度ロックを解除するまでウィジェットが使えないことがあります。</p></details>
+<details><summary>AI のタイトルが作られず、話した文章がそのまま出ます</summary><p>AI によるタイトル作成は、Apple Intelligence に対応した iPhone で、Apple Intelligence がオンになっているときに使えます。対応していない場合や、モデルの準備中、処理に時間がかかった場合は、文字起こしの結果をそのまま表示します。アプリの設定画面で、AI の利用状況を確認できます。</p></details>
+<details><summary>途中で録音が止まります</summary><p>2秒ほど黙ると、話し終わったと判断して録音を終えます。録音は最長20秒です。電話がかかってきたときなどは録音が中断され、メモは保存されません。</p></details>
+<details><summary>メモを複数残せますか</summary><p>声おきが残すメモは1件だけです。新しく話すと、前のメモと置き換わります。たくさんの情報をためるのではなく、いま覚えておきたいことを置いておくためのアプリです。</p></details>
+<details><summary>文字起こしの間違いを直したい</summary><p>アプリを開き、メイン画面の「編集」から直せます。直した内容はウィジェットにも反映されます。</p></details>
+<details><summary>録音した音声は残りますか</summary><p>残りません。音声はその場で文字にするためだけに使い、保存しません。詳しくは<a href="../privacy/">プライバシーポリシー</a>をご覧ください。</p></details>
+
+<h2>動作環境</h2>
+<table>
+<tr><td>対応機種</td><td>iPhone（iOS 26 以降）</td></tr>
+<tr><td>AI の要約</td><td>Apple Intelligence に対応した iPhone</td></tr>
+<tr><td>言語</td><td>日本語</td></tr>
+<tr><td>料金</td><td>無料</td></tr>
+</table>
+
+<h2>お問い合わせ</h2>
+<div class="contact">
+<p>不具合やご要望は、メールでお知らせください。お使いの iPhone の機種と iOS のバージョン、起きたことを書いていただけると助かります。</p>
+<p>メール：<a href="mailto:jimadaipen.dev@gmail.com">jimadaipen.dev@gmail.com</a></p>
+<p style="margin:0"><a href="../privacy/">プライバシーポリシー</a></p>
+</div>
+</main>
+</body>
+</html>
